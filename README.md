@@ -79,38 +79,6 @@ I'm a passionate **Computer Science Engineering student** from **India** with a 
 
 </div>
 
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-### SQL Query Master
-**Advanced SQL optimization and query design tool**
-- Technologies: SQL, Python, MySQL
-- [GitHub](https://github.com/kanikabisht123) • [Live Demo](#)
-
-### AI Chatbot
-**Intelligent conversational AI built with NLP**
-- Technologies: Python, TensorFlow, NLP
-- [GitHub](https://github.com/kanikabisht123) • [Live Demo](#)
-
-### Python Dashboard
-**Interactive data visualization dashboard**
-- Technologies: Python, Streamlit, Pandas
-- [GitHub](https://github.com/kanikabisht123) • [Live Demo](#)
-
-### Data Analysis Projects
-**Comprehensive data analysis and insights**
-- Technologies: Python, Pandas, Matplotlib, Seaborn
-- [GitHub](https://github.com/kanikabisht123) • [Live Demo](#)
-
-### Machine Learning Models
-**Predictive models and classification systems**
-- Technologies: Python, Scikit-learn, TensorFlow
-- [GitHub](https://github.com/kanikabisht123) • [Live Demo](#)
-
-</div>
 
 ---
 
